@@ -1,0 +1,158 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/bwa9cq6nkvue.jpg",Hot 93.2 FM Jakarta
+https://ic.mari.co.id:8443/hotfm
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://www.mahakax.com/wp-content/uploads/2022/06/logo-kisfm.png",Kis 95.1 FM Jakarta
+http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist.m3u8
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTJIisNGh7QmE4ZpLrVw3W1W08HvGvLbU0A&s",Smart 95.9 FM Jakarta
+https://cast2.my-control-panel.com/proxy/radioso3/stream
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/854/delta-fm.57e81899.png",Delta 99.1 FM Jakarta
+https://stream.rcs.revma.com/k02rmq48kxcwv
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbOar4cPXVK8MrnO6gP7fUc8fQVpkLRFPdCQ&s",Gen 98.7 FM Jakarta
+http://103.246.184.62:1935/noice_genfm/genfm/chunklist.m3u8
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/938/iswara-jakarta.3c482bf1.jpg",iSwara 101.4 FM Jakarta
+https://n12.radiojar.com/4ywdgup3bnzuv?1739561339=&rj-tok=AAABm0n-ASYAjgji2rZoqJgyww&rj-ttl=5
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrC6oNQdlo-WUOCcuRMa2pYNg69uarSGrKA&s",Jak 101 FM Jakarta
+https://wz.mari.co.id:1936/web_jakfm/jakfm/playlist.m3u8
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/d/d1/Prambors.svg/250px-Prambors.svg.png",Prambors 102.2 FM Jakarta
+http://103.24.105.90:9300/pjkt
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/KyhScvcWJM.jpg",Kiss 92 FM Singapore
+https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/JJEnxdCbGC.jpg",Mediacorp 98.7 FM Singapore
+https://playerservices.streamtheworld.com/api/livestream-redirect/987FM_PREM.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/jKhx2VFARK.jpg",Mediacorp Class 95.0 FM Singapore
+https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/AWjWGLbzkc.jpg",Mediacorp Gold 90.5 FM Singapore
+http://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905AAC.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/XPcYpkaw3f.jpg",Mediacorp Symphony 92.4 FM Singapore
+http://playerservices.streamtheworld.com/api/livestream-redirect/SYMPHONY924AAC.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/indiego.png",Mediacorp Indiego
+https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://www.bfm.my/_next/image?url=%2Flogo.png&w=256&q=75&dpl=dpl_d1b6zzAwfwARavw4ou5KPQ8yi3KG",BFM 89.9
+https://22253.live.streamtheworld.com/BFM_SC
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://images.noiceid.cc/catalog/content-1614529804201.jpg",Most 105.8 FM Jakarta
+https://wz.mari.co.id:1936/web_mostfm/mostfm/chunklist_w405836415.m3u8
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/60996.v19.png",Female Jakarta
+https://stream.rcs.revma.com/9thenqqd2ncwv
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://www.mahakax.com/wp-content/uploads/2022/06/logo-mustang.png",Mustang 88.0 FM Jakarta
+http://103.246.184.62:1935/noice_mustangfm/mustangfm/chunklist.m3u8
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL6CGCnLYeAAw8xumNQm8XyOchzHIlRGurRQ&s",OZ 90.8 FM Jakarta
+http://streaming.ozradiojakarta.com:8010/ozjakarta
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxAVchA7W7pwb5nosknbS35vA9LVwsgvNrPA&s",RRI Pro 1 91.2 FM Jakarta
+https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_2.png/276134",RRI Pro 2 105.0 FM Jakarta
+http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_3.png/276134",RRI Pro 3 88.8 FM Jakarta
+https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_4.png/276134",RRI Pro 4 92.8 FM Jakarta
+https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_5.png/276134",RRI Pro 5
+https://stream-node1.rri.co.id/streaming/41/8941/chlima.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU47MyKIxF_GJhVGQccHgoq5Z1bK7vUKvbHA&s",RRI Kanal Kenangan
+https://stream-node2.rri.co.id/streaming/40/9340/memori.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU47MyKIxF_GJhVGQccHgoq5Z1bK7vUKvbHA&s",RRI Kanal Jazz
+https://stream-node2.rri.co.id/streaming/40/9340/jazz.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU47MyKIxF_GJhVGQccHgoq5Z1bK7vUKvbHA&s",RRI Voice of Indonesia
+https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://images.seeklogo.com/logo-png/52/1/mnc-trijaya-logo-png_seeklogo-523738.png",MNC Trijaya 104.6 FM Jakarta
+https://proxy.rctiplus.com/?name=http://8.215.206.157:8002/;
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/CNA938_logo.png",Mediacorp CNA 93.8 FM Singapore
+https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvON3-ICJd7_X1OjnTq4n2EAqNDDo8aJaa8A&s",Global Radio 88.4 FM Jakarta
+http://202.147.199.98/;?1737921496499
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://media.licdn.com/dms/image/v2/D560BAQHhL4JTeXLojg/company-logo_200_200/company-logo_200_200/0/1698393615346?e=2147483647&v=beta&t=pV9eYh2_5RDGEkC-d2BYO8kM-IBD91YhmPH9pSNF6gk",Elshinta 90.0 FM Jakarta
+https://stream-ssl.arenastreaming.com:8000/jakarta
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://assets-static.therockinlife.com/wp-content/uploads/2024/12/images-1.png",The Rockin Life 87.6 FM Jakarta
+http://stream.radiojar.com/7csmg90fuqruv
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://www.tjradiojakarta.com/_next/image?url=%2Fbrand%2Ftj-radio-box.png&w=3840&q=75",TJ Radio Jakarta
+http://tjradiojakarta.arenastreaming.com:8026/live
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/5/5d/KLCBS.png/330px-KLCBS.png",KLCBS
+https://streaming.klcbsofficial.com/public/klcbs/playlist.pls
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://www.purnamafmtasik.com/wp-content/uploads/2023/07/Banner_Purnama-768x225.png.webp",87.9 Purnama FM Tasikmalaya
+https://stream.purnamafmtasik.com/listen/purnamafm/purnama
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://static.wixstatic.com/media/9448d0_cbf175382ec84ec197f42e27e965ebcf~mv2.png/v1/fill/w_236,h_236,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GettyImages-591216789.png",88.3 Pitaloka Ciamis
+https://stream.pasopatiradio.com/pitaloka
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://i0.wp.com/www.galuhfm.com/wp-content/uploads/2019/11/cropped-radio-galuh-logo.png?fit=199%2C53&ssl=1",89.5 Galuh FM Tasikmalaya
+https://stream.yaomi.blog/galuhfm
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://web.ganisrafi.my.id/logo/jasfm.jpg",Radio JAS FM
+https://stream.ganisrafi.my.id/jasfmbanjar.mp3
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="",92.3 Arbaya FM Tasikmalaya
+https://b2.alhastream.com:4270/radio
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://stylefmtasik.com/wp-content/uploads/2026/03/logo-mini.png",94.6 Style FM Tasikmalaya
+https://stream.stylefmtasik.com:9460/stream
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://thumb2.svara.id/unsafe/300x300/svara-radio-logo/bz9hvzz4gcaqgkampng0.p400x400.jpg",96.6 Actari FM Ciamis
+https://svara-stream.radioddns.net/ciamis_actarifm_mp3
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://martha-radio.com/assets/logo-3Pd4ajNX.png",101.3 Martha FM Tasikmalaya
+https://stream.zeno.fm/o1fbzkao8iotv
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://web.ganisrafi.my.id/logo/rca.png",RCA FM Banjar Asooy
+https://audio-rcafm.asooy.web.id/listen/encode/rcabackup
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://pissradio.com/assets/images/logo-peacefm-ciamis.png",102.4 PISS FM Ciamis
+https://svara-stream.radioddns.net/ciamis_pissfm_stereo
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://radio-muara-network.vercel.app/logo.png",Patroman Muara Network Musyik Asyik Nusantara
+https://ssg.streamingmurah.com:8087/listen.mp3
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://www.risfmpangandaran.com/assets/img/logo.png",RIS FM Hebring Lah
+https://stream.risfmpangandaran.com/listen/ris_fm_pangandaran/radio.mp3
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://www.medinafm.id/streaming/assets/image/logo-radio-medina-fm-garut.jpg",105.3 Medina FM Garut
+https://stream.yaomiakba.com/medinafmgarut.ogg
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://web.ganisrafi.my.id/assets/LOGO ANYARR 2024.png",Radio Pocket Kota Banjar by Rafi sudo
+https://stream.ganisrafi.my.id/radiopocket.mp3
+
+#EXTINF:-1 group-title="Jawa Barat - Priangan Timur" tvg-logo="https://cdn.instant.audio/images/logos/radioonline-co-id/suara-salira.png",Suara Salira
+https://live.suarasalira.com/listen/suarasalira/stream
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="",Kartika FM
+https://stream.pasopatiradio.com/kartikafm
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="",RRI Bandung Pro 1
+https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3
+
+#EXTINF:-1 group-title="Uncategorized" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/68/RDI_Jakarta.png?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",RDI 97.1 FM Jakarta
+http://202.147.199.99:8000/stream
+
